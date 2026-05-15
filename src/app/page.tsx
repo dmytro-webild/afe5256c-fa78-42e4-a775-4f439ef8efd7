@@ -61,7 +61,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg?_wi=1"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169845.jpg",
@@ -108,7 +108,7 @@ export default function LandingPage() {
           description: "Every site generated is mobile-first and optimized.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/graphic-designers-working-their-desk_1170-1858.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/graphic-designers-working-their-desk_1170-1858.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -127,7 +127,7 @@ export default function LandingPage() {
           },
           items: [],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/customer-relationship-management-concept_23-2150038414.jpg?_wi=2",
           imageAlt: "fast development icon",
         },
         {
@@ -138,7 +138,7 @@ export default function LandingPage() {
           },
           items: [],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/graphic-designers-working-their-desk_1170-1858.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/graphic-designers-working-their-desk_1170-1858.jpg?_wi=2",
           imageAlt: "fast development icon",
         },
         {
@@ -149,7 +149,7 @@ export default function LandingPage() {
           },
           items: [],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-using-tablet_23-2148468686.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-using-tablet_23-2148468686.jpg?_wi=1",
           imageAlt: "fast development icon",
         },
       ]}
@@ -198,7 +198,7 @@ export default function LandingPage() {
           role: "CEO",
           company: "TechCorp",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-using-tablet_23-2148468686.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/low-angle-man-using-tablet_23-2148468686.jpg?_wi=2",
         },
         {
           id: "2",
